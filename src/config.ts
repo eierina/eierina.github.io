@@ -1,9 +1,9 @@
 import type { Site, SocialObjects } from "./types";
 
 export const SITE: Site = {
-  website: "https://block-zero.io/", // replace this with your deployed domain
+  website: "https://eierina.github.io/", // replace this with your deployed domain
   author: "Edoardo Ierina",
-  profile: "https://block-zero.io/about",
+  profile: "https://eierina.github.io/about/",
   desc: "A developer's take on mastery and exploration of blockchain technology for fun and profit.",
   title: "Block::ZERO",
   ogImage: "astropaper-og.jpg",

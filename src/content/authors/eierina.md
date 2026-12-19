@@ -3,7 +3,7 @@ name: Edoardo Ierina
 avatar: /assets/avatar.png
 occupation: Software Engineer
 company: Block::ZERO
-email: edoardo@block-zero.io
+email: ""
 twitter: https://twitter.com/eierina
 linkedin: https://www.linkedin.com/in/edoardoierina
 github: https://github.com/eierina
